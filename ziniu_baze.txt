@@ -1,0 +1,243 @@
+Galutinė elektros energijos kaina, kurią galutinis vartotojas mato savo sąskaitoje, yra sudaryta iš trijų esminių dalių: pačios elektros energijos įsigijimo kainos, reguliuojamų tinklų persiuntimo paslaugų mokesčių ir valstybės nustatytų mokesčių.
+Elektros energijos įsigijimo kainą nustato jūsų pasirinktas nepriklausomas tiekėjas, o jos dydis priklauso nuo sutarties tipo – ar kaina yra fiksuota nustatytam laikotarpiui, ar ji yra dinamiška ir susieta su valandine „Nord Pool“ biržos kaina.
+Persiuntimo paslaugos mokestį, kurio kainų viršutines ribas nustato Valstybinė energetikos reguliavimo taryba (VERT), sudaro dvi pagrindinės dedamosios.
+Pirmoji persiuntimo dedamoji yra perdavimo paslauga aukštos įtampos tinklais, kurią visoje šalyje teikia Lietuvos elektros perdavimo sistemos operatorius „Litgrid“.
+Antroji persiuntimo dedamoji yra skirstymo paslauga vidutinės ir žemos įtampos tinklais iki galutinio vartotojo, kurią teikia „Energijos skirstymo operatorius“ (ESO).
+Valstybiniai mokesčiai, įtraukti į galutinę sąskaitą, apima Pridėtinės vertės mokestį (PVM), specifinį akcizo mokestį elektros energijai ir Viešuosius interesus atitinkančių paslaugų (VIAP) mokestį.
+VIAP biudžetas yra naudojamas remti atsinaujinančių išteklių elektrines, strateginius energetinio saugumo projektus ir užtikrinti elektros gamybos rezervą termofikacinėse elektrinėse.
+Nepriklausomas elektros tiekėjas yra licencijuota įmonė, kuri perka elektrą didmeninėje rinkoje ir ją parduoda galutiniams vartotojams, konkuruodama paslaugų kokybe, kainodara ir papildomomis vertėmis.
+Gaminantis vartotojas (angl. prosumer) yra aktyvus rinkos dalyvis, kuris ne tik vartoja elektrą iš tinklo, bet ir pats ją gamina, dažniausiai naudodamas nuosavą saulės elektrinę.
+Gaminantys vartotojai naudoja bendrą elektros tinklą kaip virtualią saugyklą: pagamintos energijos perteklius atiduodamas į tinklą, o prireikus energija iš jo atgaunama.
+Už naudojimąsi tinklais kaip saugykla gaminantys vartotojai atsiskaito vienu iš kelių būdų, pavyzdžiui, mokėdami nustatytą centų tarifą už kiekvieną iš tinklo atgautą kilovatvalandę.
+Kitas atsiskaitymo būdas gaminantiems vartotojams yra fiksuotas mėnesinis mokestis, kurio dydis priklauso nuo saulės elektrinės instaliuotos galios kilovatais (kW).
+Trečiasis atsiskaitymo būdas leidžia atiduoti dalį pagamintos energijos (procentais) tinklų operatoriui kaip mokestį už naudojimąsi tinklo infrastruktūra.
+Ketvirtasis, hibridinis modelis, leidžia kombinuoti atsiskaitymą pagaminta energija ir pinigais, siekiant optimizuoti išlaidas pagal individualius vartojimo įpročius.
+Elektros kaina „Nord Pool“ biržos Lietuvos kainų zonoje keičiasi kiekvieną valandą ir priklauso nuo vietinės gamybos, suvartojimo, oro sąlygų ir elektros srautų per tarpsistemines jungtis.
+Pigiausia elektra biržoje dažniausiai būna gilią naktį ir savaitgaliais, kuomet dėl sumažėjusios pramonės ir verslo veiklos bendras elektros poreikis tinkle yra mažiausias.
+Brangiausia elektra biržoje paprastai fiksuojama ryto piko metu (07:00–10:00) ir vakaro piko metu (17:00–21:00), kai gyventojų ir verslo vartojimas pasiekia maksimumą.
+Neigiama elektros kaina yra retas reiškinys, pasitaikantis, kai atsinaujinančių šaltinių gamyba drastiškai viršija momentinį vartojimą, o vartotojams su biržos planais teoriškai yra primokama už vartojimą, neįskaitant tinklo mokesčių.
+ESO, arba Energijos skirstymo operatorius, yra atsakingas už visą žemos ir vidutinės įtampos elektros skirstymo infrastruktūrą, apimančią kabelius, oro linijas, transformatorines ir apskaitos prietaisus.
+ESO pagrindinės funkcijos yra gedimų šalinimas tinkle, naujų vartotojų prijungimas, leistinosios galios didinimas, išmaniųjų skaitiklių diegimas ir tinklų priežiūra bei modernizavimas.
+Objekto leistinoji naudoti galia (kW) apibrėžia maksimalų galingumą, kurį galima naudoti vienu metu; ją viršijus, suveikia automatiniai saugikliai, kad apsaugotų tinklą nuo perkrovos.
+Kilovatas (kW) yra momentinės galios matavimo vienetas, o kilovatvalandė (kWh) yra energijos kiekio matavimo vienetas, rodantis, kiek energijos suvartota per tam tikrą laiką, ir būtent už kWh mokama sąskaitose.
+Išmanieji skaitikliai automatiškai ir nuotoliniu būdu perduoda detalius valandinius suvartojimo duomenis tiekėjui ir ESO, taip panaikinant poreikį vartotojams rankiniu būdu deklaruoti rodmenis.
+Buitiniai vartotojai gali rinktis vienos laiko zonos tarifo planą, kai elektros kaina yra vienoda visą parą, arba dviejų laiko zonų planą, kai kaina skiriasi dieną ir naktį/savaitgaliais.
+Dviejų laiko zonų tarifas yra ekonomiškai pagrįstas tiems namų ūkiams, kurie bent trečdalį visos elektros suvartoja pigesniu tarifu, pavyzdžiui, kraunant elektromobilį ar naudojant buitinę techniką naktimis.
+Dieninė tarifo zona vasaros laiku galioja darbo dienomis nuo 8 ryto iki 11 vakaro, o likusiu laiku ir visą parą savaitgaliais bei švenčių dienomis taikoma pigesnė naktinė/savaitgalio zona.
+Žiemos laiku dieninis tarifas galioja valanda anksčiau, nuo 7 ryto iki 10 vakaro darbo dienomis.
+Staigus ir nepaaiškinamas elektros suvartojimo šuolis gali reikšti sugedusį prietaisą, elektros instaliacijos nuotėkį, neteisėtą prisijungimą arba tiesiog pamirštą išjungti galingą įrenginį.
+Nutolusios saulės elektrinės suteikia galimybę daugiabučių gyventojams ar neturintiems tinkamo stogo įsigyti dalį pramoninio saulės parko ir naudoti jo pagamintą elektrą savo buto poreikiams.
+Valstybinė energetikos reguliavimo taryba (VERT) yra nepriklausoma institucija, kuri reguliuoja energetikos sektorių, nustato persiuntimo kainų viršutines ribas ir sprendžia vartotojų bei tiekėjų ginčus.
+Dingus elektrai, pirmiausia rekomenduojama patikrinti savo namų ar buto automatinius saugiklius; jei jie tvarkingi, apie gedimą reikia pranešti ESO trumpuoju numeriu 1852.
+Elektros įvadas į pastatą gali būti vienfazis, skirtas mažesnės galios poreikiams, arba trifazis, būtinas didesnės galios įrenginiams, tokiems kaip indukcinės viryklės ar elektromobilių stotelės.
+Norint pasididinti leistinąją galią, būtina kreiptis į ESO dėl techninių sąlygų išdavimo; šis procesas gali apimti įvadinio kabelio keitimą ar kitus tinklo pertvarkymo darbus.
+Efektyviausi elektros taupymo būdai apima kaitrinių lempučių keitimą į LED, aukščiausios energijos klasės buitinės technikos naudojimą ir prietaisų išjungimą iš lizdo, kad būtų išvengta "fantominės" energijos vartojimo budėjimo režimu.
+Šilumos siurbliai ir elektromobilių įkrovimo stotelės yra laikomi vienais didžiausių elektros energijos vartotojų šiuolaikiniame namų ūkyje, galinčių padidinti mėnesio sąskaitą kelis kartus.
+Elektros energijos balansavimas yra nuolatinis procesas, kuriuo tinklo operatorius užtikrina, kad pagamintos ir suvartotos elektros kiekis tinkle sutaptų kiekvieną akimirką, taip išlaikant stabilų 50 Hz dažnį.
+Sistemos dažnio nukrypimas nuo 50 Hz ribos gali sukelti grandininę reakciją ir didelio masto elektros tinklo avariją, vadinamą "blackout".
+Išmanieji tinklai (angl. Smart Grids) yra modernizuota elektros tinklų koncepcija, kuri naudoja skaitmenines technologijas efektyvesniam elektros srautų valdymui ir lankstesniam atsinaujinančių šaltinių integravimui.
+Paklausos telkimas (angl. Demand Response) yra paslauga, kai vartotojai už finansinį atlygį sutinka piko valandomis laikinai sumažinti savo elektros vartojimą, taip padedant balansuoti tinklą.
+Žalieji sertifikatai, arba kilmės garantijos, yra elektroniniai dokumentai, įrodantys, kad nurodytas elektros kiekis buvo pagamintas iš atsinaujinančių energijos išteklių.
+„Litgrid“ yra Lietuvos elektros perdavimo sistemos operatorius, valdantis aukštos įtampos linijas, transformatorių pastotes ir strategines tarpsistemines jungtis su kaimyninėmis šalimis.
+Elektros kaupikliai (baterijos) leidžia kaupti pigios elektros perteklių ir jį panaudoti vėliau, kai elektra brangesnė, taip didinant energetinę nepriklausomybę ir mažinant sąskaitas.
+Dinaminis galios valdymas yra technologija, leidžianti išmaniajai elektromobilio stotelei automatiškai reguliuoti krovimo galią, prisitaikant prie bendros pastato apkrovos ir neviršijant leistinos galios.
+Garantinis tiekimas yra laikina elektros tiekimo paslauga, kurią ESO užtikrina vartotojams, netikėtai praradusiems savo nepriklausomą tiekėją, kol vartotojas pasirenka naują.
+Visuomeninis tiekimas yra valstybės reguliuojama paslauga, skirta buitiniams vartotojams, kurie nėra pasirinkę nepriklausomo tiekėjo; jo kaina keičiasi du kartus per metus.
+Lietuvos elektros tinklų sinchronizacija su kontinentinės Europos tinklais yra strateginis projektas, kuriuo siekiama atsijungti nuo posovietinės sistemos ir tapti visaverte Europos energetikos dalimi.
+Tarpsisteminės elektros jungtis „NordBalt“ su Švedija ir „LitPol Link“ su Lenkija yra gyvybiškai svarbios elektros importui, eksportui ir kainų stabilumui.
+Būsima jūrinė aukštos įtampos nuolatinės srovės jungtis „Harmony Link“ su Lenkija dar labiau sustiprins Baltijos šalių integraciją į Europos tinklus.
+Atsijungimas nuo BRELL elektros žiedo (Baltarusija, Rusija, Estija, Latvija, Lietuva) yra galutinis Lietuvos energetinės sistemos savarankiškumo ir integracijos į Vakarus etapas.
+Valstybė per Aplinkos projektų valdymo agentūrą (APVA) reguliariai teikia finansinę paramą gyventojams, norintiems įsirengti saulės elektrines ar įsigyti dalį nutolusio parko.
+Gaminančio vartotojo per metus į tinklą atiduota ir sukaupta perteklinė energija turi būti atgauta per kaupimo laikotarpį, kuris baigiasi kitų metų kovo 31 dieną.
+Reaktyvioji galia yra techninis parametras, aktualus verslo klientams, naudojantiems variklius; už jos viršijimą taikomi papildomi mokesčiai.
+Galios mechanizmas yra rinka pagrįsta priemonė, skirta užtikrinti, kad šalyje visada būtų pakankamai rezervinių elektros gamybos pajėgumų, kurie galėtų būti greitai aktyvuoti.
+Išmanusis elektromobilio krovimas (angl. Smart Charging) leidžia automatiškai krauti automobilį tada, kai elektra biržoje yra pigiausia, pavyzdžiui, naktį.
+Energetinė bendrija yra piliečių ar vietos valdžios subjektas, kuris gali bendrai gaminti, vartoti, kaupti ir parduoti elektros energiją bendruomenės viduje.
+Lankstumo paslaugos yra nauja rinka, kurioje vartotojai, galintys lanksčiai valdyti savo vartojimą, gali parduoti šį lankstumą tinklo operatoriui ir uždirbti.
+Sistemos inercija yra tradicinių elektrinių su dideliais besisukančiais generatoriais savybė, kuri natūraliai stabilizuoja tinklo dažnį; jos mažėja didėjant saulės ir vėjo elektrinių daliai.
+Juodasis startas (angl. Black start) yra gebėjimas atstatyti elektros tiekimą po visiškos sisteminės avarijos, naudojant elektrines, kurios gali pasileisti be išorinio maitinimo šaltinio.
+"Dienos prieš" (Day-ahead) rinka yra pagrindinis „Nord Pool“ prekybos segmentas, kuriame nustatomos kainos ir prekybos apimtys kitai parai.
+"Einamosios dienos" (Intraday) rinka leidžia prekybos dalyviams koreguoti savo pozicijas artėjant realiam elektros pristatymo laikui, reaguojant į pasikeitusias prognozes.
+Elektros rinkos susiejimas (angl. Market coupling) yra mechanizmas, kai kaimyninių šalių biržos sujungiamos į vieną algoritmą, kuris optimizuoja elektros srautus ir išlygina kainas regione.
+Balansavimo energijos rinka yra speciali rinka, kurioje tinklo operatorius perka arba parduoda elektrą realiu laiku, kad išlaikytų sistemos balansą.
+Dažnio valdymo rezervai (FCR, aFRR, mFRR) yra pagalbinės paslaugos, kurias teikia elektrinės ir vartotojai, padedantys operatoriui palaikyti stabilų 50 Hz dažnį.
+Decentralizuota gamyba reiškia perėjimą nuo kelių didelių elektrinių prie daugybės mažų, pasklidusių gamybos šaltinių, tokių kaip privačios saulės elektrinės.
+Transporto elektrifikacija yra procesas, kai vidaus degimo varikliais varomas transportas keičiamas elektriniu, taip smarkiai didinant bendrą elektros energijos poreikį ateityje.
+Vehicle-to-Grid (V2G) yra ateities technologija, kuri leis elektromobilių baterijas naudoti ne tik krovimui, bet ir energijos grąžinimui į tinklą piko metu.
+Power-to-X (P2X) yra technologijų grupė, leidžianti elektros energijos perteklių paversti kitais produktais, tokiais kaip žaliasis vandenilis, sintetinės dujos ar amoniakas.
+Energetinis efektyvumas reiškia to paties rezultato pasiekimą naudojant mažiau energijos, pavyzdžiui, apšiltinus pastatą arba naudojant efektyvesnę buitinę techniką.
+Buitinės technikos energijos vartojimo efektyvumo klasės (nuo G iki A) padeda vartotojams palyginti prietaisų ekonomiškumą ir pasirinkti tą, kuris naudos mažiausiai elektros.
+Didmeninė elektros kaina yra kaina, kuria prekiaujama „Nord Pool“ biržoje; ją sudaro tik pati energija, be jokių tinklo ar valstybės mokesčių.
+Kogeneracija yra procesas, kurio metu vienu metu gaminama ir elektros, ir šilumos energija, taip pasiekiamas žymiai didesnis bendras kuro panaudojimo efektyvumas.
+Šilumos siurbliai naudoja elektrą ne tiesiogiai šildymui, o šilumos perkėlimui iš vienos aplinkos į kitą, todėl yra 3-5 kartus efektyvesni už elektrinius radiatorius.
+Tiesioginė srovė (DC) ir kintamoji srovė (AC) yra du elektros srovės tipai; saulės moduliai gamina DC, o tinkluose naudojama AC, todėl reikalingi inverteriai.
+Inverteris (keitiklis) yra įrenginys, kuris paverčia saulės modulių pagamintą nuolatinę srovę (DC) į kintamąją srovę (AC), tinkamą naudoti buityje ir atiduoti į tinklą.
+Mikroelektrinė (angl. microgrid) yra lokali, iš dalies arba visiškai nuo pagrindinio tinklo galinti atsijungti elektros sistema su savo gamybos šaltiniais ir vartotojais.
+Kaskadinė avarija (angl. cascading failure) yra procesas, kai vienas gedimas elektros tinkle išprovokuoja kitus, išplisdamas kaip domino efektas ir sukeldamas masinį elektros atsijungimą.
+SCADA (Supervisory Control and Data Acquisition) yra kompiuterizuota sistema, kurią tinklų operatoriai naudoja nuotoliniam elektros tinklo stebėjimui ir valdymui realiu laiku.
+Atsinaujinančių išteklių intermitentiškumas (nepastovumas) yra pagrindinis iššūkis energetikos sistemai, kadangi saulė šviečia, o vėjas pučia ne visada, kai reikia energijos.
+Kaupimo laikotarpio pabaigoje, kovo 31 d., nepanaudotas gaminančio vartotojo sukauptas energijos kiekis yra anuliuojamas, todėl svarbu tinkamai planuoti gamybą ir vartojimą.
+Galios koeficientas (cos φ) yra techninis rodiklis, parodantis, kaip efektyviai elektros įrenginys naudoja jam tiekiamą energiją; idealus koeficientas yra 1.
+Elektros energijos sutartis su tiekėju yra terminuota arba neterminuota; terminuotos sutartys dažnai siūlo geresnes sąlygas, bet numato netesybas už nutraukimą anksčiau laiko.
+Tiekėjo keitimo procesas yra nemokamas ir paprastas – vartotojui tereikia pasirašyti sutartį su nauju tiekėju, o visais techniniais formalumais pasirūpina pats tiekėjas.
+Elektros rinkos liberalizavimas yra procesas, kurio metu monopolinė struktūra buvo pakeista konkurencinga rinka, leidžiančia vartotojams laisvai pasirinkti elektros tiekėją.
+Energetinis skurdas yra situacija, kai namų ūkis negali sau leisti pakankamai apšildyti savo būsto ar naudotis kitomis būtinomis energetinėmis paslaugomis.
+Atviros prieigos principas (angl. Third-Party Access) įpareigoja tinklų operatorius suteikti vienodas ir nediskriminacines sąlygas visiems rinkos dalyviams naudotis elektros tinklais.
+Tinklo perkrova (angl. Grid congestion) atsiranda, kai dėl fizinių apribojimų neįmanoma perduoti visos elektros energijos iš gamybos vietos į vartojimo vietą.
+Perplanavimas (angl. Redispatching) yra procesas, kai tinklo operatorius nurodo elektrinėms pakeisti savo gamybos planus, kad būtų išvengta tinklo perkrovų.
+Aukštos įtampos nuolatinės srovės (HVDC) technologijos, naudojamos jungtyse kaip "NordBalt", leidžia efektyviai perduoti didelius elektros kiekius dideliais atstumais su mažesniais nuostoliais.
+Sinchroninis kompensatorius yra didelis besisukantis įrenginys, kuris prijungiamas prie tinklo, kad suteiktų jam trūkstamos inercijos ir padidintų sistemos stabilumą.
+Elektros tinklo harmonikos yra nepageidaujami įtampos ir srovės iškraipymai, kuriuos sukelia modernūs elektroniniai prietaisai ir kurie gali pakenkti jautriai įrangai.
+Aktyvioji galia (matuojama W) yra realiai darbą atliekanti galia, o reaktyvioji galia (matuojama VAr) yra reikalinga magnetiniams laukams sukurti varikliuose ir transformatoriuose.
+Sektorių sujungimas (angl. sector coupling) yra strategija, kuria siekiama integruoti elektros, šilumos, transporto ir pramonės sektorius, kad būtų efektyviau išnaudojama atsinaujinanti energija.
+Skaitmeninis tinklo dvynys (angl. Digital Twin) yra virtualus, realiu laiku veikiantis elektros tinklo modelis, naudojamas simuliacijoms, gedimų prognozavimui ir optimizavimui.
+Kibernetinis saugumas tampa kritiškai svarbus energetikos sektoriuje, nes išmanieji tinklai ir skaitmeninės valdymo sistemos yra pažeidžiamos programišių atakoms.
+ES Energetikos reguliavimo institucijų bendradarbiavimo agentūra (ACER) dirba siekdama sukurti bendrą ir konkurencingą Europos energijos rinką.
+Europos perdavimo sistemos operatorių tinklas (ENTSO-E) atstovauja visiems Europos perdavimo sistemos operatoriams ir yra atsakingas už bendrų tinklo kodeksų ir veikimo taisyklių kūrimą.
+Išvestinės finansinės priemonės, tokios kaip ateities sandoriai (futures), leidžia rinkos dalyviams apsidrausti nuo būsimų elektros kainų svyravimų.
+Kilmės garantijų prekyba leidžia įmonėms, kurios fiziškai negali nusipirkti žaliosios energijos, įsigyti sertifikatus ir taip deklaruoti, jog jų suvartota energija yra iš atsinaujinančių šaltinių.
+Gamybos ribojimas (angl. curtailment) yra procesas, kai vėjo ar saulės elektrinėms nurodoma laikinai sumažinti arba sustabdyti gamybą dėl tinklo perkrovos ar perteklinės energijos.
+Hibridinė elektrinė yra objektas, kuriame vienoje vietoje yra apjungtos kelios gamybos technologijos, pavyzdžiui, saulės moduliai, vėjo turbinos ir baterijų kaupikliai.
+Jūros vėjo elektrinės (angl. offshore wind) yra laikomos vienu perspektyviausių didelės apimties žaliosios energijos gamybos šaltinių ateityje.
+Transformatorių pastotės yra elektros tinklo mazgai, kuriuose įtampa yra paaukštinama perdavimui arba pažeminama skirstymui galutiniams vartotojams.
+Transformacijos nuostoliai yra neišvengiamas energijos praradimas šilumos pavidalu, kai elektros įtampa yra keičiama transformatoriuose.
+Įtampos reguliavimas yra nuolatinis procesas, kuriuo tinklo operatorius užtikrina, kad įtampa visuose tinklo taškuose išliktų leistinose ribose.
+Dinaminiai tarifai yra pažangūs planai, kai elektros kaina vartotojui keičiasi kas valandą pagal biržos kainą, skatinant vartojimą pigiausiomis valandomis.
+Universalioji paslauga yra prievolė užtikrinti, kad visi buitiniai vartotojai turėtų teisę gauti elektros energiją už pagrįstą, lengvai palyginamą ir skaidrią kainą.
+Sąskaitoje už elektrą privaloma aiškiai ir suprantamai nurodyti visas kainos dedamąsias, suvartotą kiekį ir kontaktinę informaciją nusiskundimams.
+"Net-metering" ir "net-billing" yra skirtingi gaminančių vartotojų atsiskaitymo modeliai: vienu atveju apskaitoma energija (kWh), kitu – finansinė vertė (eurais).
+"Už skaitiklio" (angl. behind-the-meter) sprendimai, tokie kaip saulės elektrinės ir baterijos, yra įrengiami vartotojo pusėje, mažinant jo priklausomybę nuo tinklo.
+Izoliuoto darbo režimas (angl. islanding) yra mikroelektrinės gebėjimas atsijungti nuo pagrindinio tinklo avarijos metu ir toliau tiekti energiją savo vartotojams.
+Elektros energijos tankis reiškia energijos kiekį, kurį galima sukaupti tam tikrame tūryje ar masėje; tai ypač svarbus parametras baterijų technologijoms.
+Pažangioji matavimo infrastruktūra (angl. Advanced Metering Infrastructure, AMI) apima ne tik pačius išmaniuosius skaitiklius, bet ir visą komunikacijos tinklą bei duomenų valdymo sistemas.
+Duomenų centrai tampa vis reikšmingesniais elektros vartotojais, kurių pastovus ir didelis energijos poreikis kelia naujus iššūkius elektros tinklams.
+Elektromagnetinis suderinamumas (EMC) yra reikalavimas, kad elektriniai prietaisai veiktų netrikdydami vieni kitų ir būtų atsparūs išoriniams elektromagnetiniams trikdžiams.
+Fazinė įtampa yra įtampa tarp fazinio laido ir nulio, o linijinė įtampa yra įtampa tarp dviejų fazinių laidų trifazėje sistemoje.
+Sužadinimo sistema yra sinchroninio generatoriaus dalis, kuri reguliuoja jo gaminamos elektros įtampą ir reaktyviąją galią.
+Apsauginė relė yra automatinis įrenginys, kuris aptinka gedimus elektros tinkle, tokius kaip trumpieji jungimai, ir duoda komandą grandinės pertraukikliui atsijungti.
+"Šaltasis" rezervas yra elektrinės, kurios yra išjungtos, bet gali būti paleistos ir sinchronizuotos su tinklu per kelias valandas ar dienas.
+"Karštasis" rezervas yra veikiančios, bet ne pilna galia dirbančios elektrinės, kurios gali greitai padidinti gamybą per kelias minutes.
+Slenkstinė kaina (angl. marginal price) biržoje yra nustatoma pagal brangiausios elektrinės, kurios dar reikia rinkos poreikiui patenkinti, pasiūlytą kainą.
+Rinkos galia yra vieno ar kelių rinkos dalyvių gebėjimas daryti įtaką elektros kainai savo naudai, kurį stengiasi riboti reguliavimo institucijos.
+Laidų ir kabelių varža yra pagrindinė elektros energijos nuostolių perdavimo ir skirstymo metu priežastis.
+Elektros lankas yra pavojingas reiškinys, susidarantis komutuojant aukštos įtampos grandines, ir reikalaujantis specialių gesinimo priemonių grandinės pertraukikliuose.
+Termovizinis patikrinimas yra profilaktinė priemonė, leidžianti bekontakčiu būdu aptikti perkaistančius elementus elektros įrenginiuose ir užkirsti kelią gedimams.
+Gaminančių vartotojų apskaitos laikotarpis paprastai trunka nuo balandžio 1 d. iki kitų metų kovo 31 d., po kurio sukauptas perteklius anuliuojamas.
+Elektros tiekimo patikimumo rodikliai SAIDI ir SAIFI parodo vidutinę neplanuotų atsijungimų trukmę ir dažnį vienam vartotojui per metus.
+Apsaugos klasė (pvz., IP65) nurodo elektros įrenginio korpuso atsparumą dulkėms ir drėgmei.
+Tinklo topologija (pvz., radialinė, žiedinė) apibūdina, kaip elektros linijos ir pastotės yra sujungtos tarpusavyje, ir tai turi įtakos tinklo patikimumui.
+Srovės transformatoriai ir įtampos transformatoriai yra naudojami aukštoms srovėms ir įtampoms sumažinti iki saugių lygių matavimo ir apsaugos prietaisams.
+Elektrinių savosios reikmės yra elektros energijos kiekis, kurį pati elektrinė suvartoja savo technologiniams procesams užtikrinti.
+Optimizuotojas (angl. power optimizer) yra prie saulės modulio jungiamas įrenginys, kuris leidžia kiekvienam moduliui veikti maksimaliu efektyvumu, nepriklausomai nuo kitų modulių.
+Styginių inverterių (angl. string inverter) atveju keli saulės moduliai yra jungiami nuosekliai į vieną grandinę, o tai yra pigesnis, bet mažiau lankstus sprendimas.
+Agrovoltaika (angl. agrivoltaics) yra praktika, kai žemės ūkis ir saulės energijos gamyba yra integruojami tame pačiame žemės plote.
+Plaukiojančios saulės elektrinės (angl. floating solar) yra įrengiamos ant vandens telkinių, tokių kaip tvenkiniai ar ežerai, taip taupant žemės plotą.
+Kaupimo sistemos talpa matuojama kilovatvalandėmis (kWh) ir parodo, kiek energijos ji gali sukaupti, o galia kilovatais (kW) parodo, kaip greitai ji gali tą energiją atiduoti ar priimti.
+Vandenilio elektrolizeris yra įrenginys, kuris, naudodamas elektrą, skaido vandenį į vandenilį ir deguonį, taip paverčiant elektros energiją chemine energija.
+Kuro elementas yra įrenginys, veikiantis atvirkščiai nei elektrolizeris – jame vandenilis reaguoja su deguonimi, gamindamas elektrą ir vandenį.
+Geoterminė energija naudoja žemės gelmių šilumą elektrai arba šildymui gaminti, tačiau Lietuvoje jos potencialas yra ribotas.
+Biomasės elektrinės degina medienos skiedras ar kitas organines atliekas, kad pagamintų garą, sukantį turbiną ir generatorių.
+Priverstinis gamybos atjungimas (angl. load shedding) yra kraštutinė priemonė, kai operatorius, siekdamas išvengti visos sistemos griūties, yra priverstas atjungti dalį vartotojų.
+Fazės kampas yra skirtumas tarp įtampos ir srovės sinusinių bangų, svarbus stabilumo analizei ir elektros srautų valdymui tinkle.
+Apkrovos grafikas yra diagrama, parodanti elektros energijos suvartojimo kitimą per tam tikrą laikotarpį, pavyzdžiui, parą ar savaitę.
+Maksimalios galios mokestis yra verslo klientams taikomas mokestis už didžiausią per mėnesį pasiektą galią, skatinantis tolygesnį vartojimą.
+Nulinės išlygos grandinės pertraukiklis (angl. Residual Current Device, RCD) yra saugos įtaisas, apsaugantis nuo pavojingo elektros smūgio aptikus nuotėkio srovę.
+Įžeminimas yra būtina saugos priemonė, sujungianti elektros prietaisų korpusus su žeme, kad gedimo atveju srovė nutekėtų į žemę, o ne per žmogaus kūną.
+Žaibosauga apsaugo pastatus ir elektros įrenginius nuo tiesioginio žaibo smūgio ir jo sukeliamų viršįtampių tinkle.
+Viršįtampių ribotuvai (angl. Surge Protection Devices, SPD) yra įrenginiai, montuojami elektros skyduose, siekiant apsaugoti jautrią elektroniką nuo trumpalaikių įtampos šuolių.
+Elektros energijos kokybė yra apibrėžiama standartais, kurie nustato leistinus įtampos lygio, dažnio, harmonikų ir kitų parametrų nuokrypius.
+Elektros energijos tiekimo nutraukimas dėl skolos gali būti taikomas tik po kelių įspėjimų ir suteikus vartotojui galimybę padengti įsiskolinimą.
+Saugomų vartotojų kategorijai priklauso ligoninės ir kiti kritinės infrastruktūros objektai, kuriems elektros tiekimas turi būti užtikrintas aukščiausiu prioritetu.
+Elektros energijos vagystė yra nusikalstama veika, apimanti neteisėtą prisijungimą prie tinklo arba apskaitos prietaisų poveikį siekiant sumažinti rodmenis.
+Kruonio hidroakumuliacinė elektrinė veikia kaip milžiniška baterija, naktimis pumpuodama vandenį į aukštutinį baseiną, o piko metu jį leisdama žemyn ir gamindama brangią elektrą.
+Elektros perdavimo linijų apsaugos zonos yra teritorijos, kuriose draudžiama statyti pastatus, sodinti aukštus medžius ir vykdyti kitą veiklą, galinčią kelti pavojų linijų saugumui.
+Elektros energijos agregatorius yra įmonė, kuri sujungia daugybę mažų vartotojų ar gamintojų į vieną portfelį ir siūlo jų lankstumą arba pagamintą energiją rinkoje.
+Bendrasis prisijungimo taškas (angl. Point of Common Coupling, PCC) yra vieta elektros tinkle, kurioje yra prijungtas vartotojo arba gamintojo įrenginys.
+Atominė energetika Lietuvoje buvo nutraukta uždarius Ignalinos atominę elektrinę, tačiau diskusijos dėl mažų modulinių reaktorių ateityje periodiškai atsinaujina.
+Elektros tinklo atsparumas (angl. resilience) yra sistemos gebėjimas atlaikyti didelius trikdžius (pvz., ekstremalias oro sąlygas ar atakas) ir greitai atstatyti normalų veikimą.
+"Šimtmečio projektas" – tai Lietuvos elektros tinklų sinchronizacijos su kontinentinės Europos tinklais neoficialus pavadinimas.
+Elektros rinkos stebėseną vykdo VERT, analizuodama kainų pokyčius, konkurencijos lygį ir užtikrindama, kad nebūtų piktnaudžiaujama dominuojančia padėtimi.
+"Spaudimo taškai" (angl. bottlenecks) tinkle yra vietos, kuriose perdavimo pajėgumai yra nepakankami ir riboja laisvą elektros prekybą tarp regionų.
+Aukciono principas "Nord Pool" biržoje reiškia, kad visi gamintojai, kurių pasiūlymai buvo priimti, gauna vienodą, slenkstinę kainą už savo pagamintą elektrą.
+Pažeidžiami vartotojai yra socialiai remtini asmenys, kuriems taikomos papildomos apsaugos priemonės, pavyzdžiui, draudimas atjungti elektrą žiemos metu dėl įsiskolinimo.
+Baterijų degradacija yra natūralus procesas, kai laikui bėgant ir dėl naudojimo mažėja baterijos talpa ir efektyvumas.
+Elektros energijos kaupiklių gaisro rizika yra vienas iš pagrindinių saugumo iššūkių, reikalaujantis specialių gaisrų gesinimo sistemų ir prevencijos priemonių.
+Dvikryptis krovimas (angl. bidirectional charging) yra bendras terminas V2G ir panašioms technologijoms, kai elektra gali tekėti tiek į elektromobilio bateriją, tiek iš jos.
+"Žaliasis" vandenilis yra gaminamas elektrolizės būdu naudojant tik atsinaujinančių išteklių pagamintą elektrą.
+Elektros kaip paslaugos modelis (angl. Energy as a Service, EaaS) yra naujas verslo modelis, kai klientas moka ne už suvartotas kilovatvalandes, o už galutinį rezultatą, pavyzdžiui, apšvietimą ar šilumos komfortą.
+Dirbtinis intelektas (AI) energetikoje yra naudojamas tikslesniam gamybos ir vartojimo prognozavimui, tinklo optimizavimui ir gedimų prevencijai.
+Blokų grandinės (angl. blockchain) technologija yra tiriama kaip potencialus sprendimas skaidriai ir saugiai tiesioginei prekybai elektra tarp vartotojų (peer-to-peer trading).
+Elektros tinklo stabilumas priklauso nuo trijų pagrindinių parametrų balanso: įtampos stabilumo, dažnio stabilumo ir fazių kampo stabilumo.
+Tinklo kodai (angl. network codes) yra bendros Europos Sąjungos taisyklės, nustatančios techninius ir rinkos reikalavimus visiems tinklo naudotojams, siekiant sukurti vieningą rinką.
+Elektros įrenginių bandymai ir matavimai, tokie kaip izoliacijos varžos matavimas, yra būtini norint užtikrinti saugų ir patikimą jų veikimą.
+Monokristaliniai ir polikristaliniai saulės moduliai yra du pagrindiniai tipai, besiskiriantys gamybos technologija, efektyvumu ir išvaizda.
+Saulės elektrinės efektyvumas priklauso ne tik nuo modulių, bet ir nuo aplinkos veiksnių, tokių kaip oro temperatūra (karštis mažina efektyvumą), šešėliai ir oro užterštumas.
+Tiekėjo siūlomi "žalieji planai" dažniausiai reiškia, kad tiekėjas nuperka kilmės garantijas, atitinkančias jūsų suvartotą energijos kiekį.
+ESO savitarnos svetainė leidžia vartotojams patogiai deklaruoti rodmenis (jei skaitiklis ne išmanusis), peržiūrėti vartojimo istoriją, pranešti apie gedimus ir teikti prašymus.
+Elektros energijos išankstinio apmokėjimo paslauga leidžia vartotojams sumokėti už norimą energijos kiekį iš anksto ir jį vartoti, kol baigsis kreditas.
+Teisė į kompensaciją atsiranda, jei elektros tiekimas dėl operatoriaus kaltės nutrūksta ilgiau nei nustatyta taisyklėse.
+Sutarties nutraukimo mokestis gali būti taikomas, jei vartotojas nusprendžia nutraukti terminuotą fiksuotos kainos sutartį anksčiau laiko.
+Automatizuotas tinklo valdymas (angl. distribution automation) naudoja nuotoliniu būdu valdomus jungiklius ir jutiklius, kad greičiau izoliuotų gedimus ir atstatytų tiekimą sveikiems tinklo segmentams.
+Elektros energijos arbitražas yra praktika, kai baterijos savininkas perka elektrą, kai ji pigi, ir parduoda ją atgal į tinklą, kai ji brangi, taip uždirbdamas iš kainų skirtumo.
+Vidutinė elektros energijos kaina (angl. Levelized Cost of Energy, LCOE) yra rodiklis, naudojamas palyginti skirtingų elektros gamybos technologijų sąnaudas per visą jų gyvavimo ciklą.
+Elektros pirkimo sutartis (angl. Power Purchase Agreement, PPA) yra ilgalaikė sutartis tarp elektros gamintojo ir pirkėjo, kurioje fiksuojama kaina ir tiekimo sąlygos.
+Tinklo atskyrimas (angl. unbundling) yra reguliacinis reikalavimas atskirti elektros gamybos, perdavimo, skirstymo ir tiekimo veiklas į atskiras įmones, siekiant skatinti konkurenciją.
+Gedimų peržiūros geba (angl. Fault Ride Through, FRT) yra elektrinės gebėjimas išlikti prijungtai prie tinklo ir veikti trumpalaikių gedimų, tokių kaip įtampos įkritimai, metu.
+Dažnio pokyčio greitis (angl. Rate of Change of Frequency, RoCoF) yra svarbus tinklo stabilumo rodiklis, rodantis, kaip greitai kinta dažnis po didelio sutrikimo, pavyzdžiui, atsijungus didelei elektrinei.
+Srautinės baterijos (angl. flow batteries) yra kaupiklių tipas, kuriame energija saugoma skystuose elektrolituose, leidžiantis lengvai keisti talpą ir galią nepriklausomai vienai nuo kitos.
+Bifacialiniai saulės moduliai gali gaminti elektrą iš abiejų pusių, sugerdami ne tik tiesioginius saulės spindulius iš viršaus, bet ir atspindėtą šviesą iš apačios.
+PERC (Passivated Emitter and Rear Cell) yra saulės elementų technologija, kuri padidina efektyvumą geriau sugerdama šviesą ir sumažindama elektronų rekombinacijos nuostolius.
+STATCOM (Static Synchronous Compensator) yra galios elektronikos įrenginys, greitai reguliuojantis reaktyviąją galią ir įtampą tinkle, taip didinant jo stabilumą.
+Virtuali elektrinė (angl. Virtual Power Plant, VPP) yra sistema, kuri sujungia daugybę pasklidusių energijos išteklių (pvz., saulės elektrinių, baterijų, valdomų apkrovų) ir valdo juos kaip vieną didelį, lankstų vienetą.
+Rinkos padalijimas (angl. market splitting) įvyksta, kai dėl tinklo perkrovų tarp kainų zonų susidaro kainų skirtumas, ir prekyba yra apribojama.
+Finansinės perdavimo teisės (angl. Financial Transmission Rights, FTR) yra finansinis instrumentas, leidžiantis rinkos dalyviams apsidrausti nuo kainų skirtumo tarp skirtingų kainų zonų.
+Apsauga nuo lankinio trumpojo jungimo (angl. arc flash) yra saugos priemonių visuma, skirta apsaugoti darbuotojus nuo itin pavojingo elektros lanko sprogimo padarinių.
+Kritinių pikų kainodara (angl. Critical Peak Pricing, CPP) yra dinaminio tarifo rūšis, kai itin aukštas tarifas taikomas tik keliomis valandomis per metus, kuomet sistemos apkrova yra didžiausia.
+Gyvavimo ciklo analizė (angl. Life Cycle Assessment, LCA) yra metodas, skirtas įvertinti visą produkto, pavyzdžiui, saulės modulio ar vėjo turbinos, poveikį aplinkai nuo gamybos iki utilizavimo.
+Tinklo anglies dioksido intensyvumas parodo, kiek CO2 išmetama į atmosferą pagaminant vieną kilovatvalandę elektros energijos konkrečiu laiku ir konkrečioje vietoje.
+Tiesioginės pavaros vėjo turbinos (angl. direct-drive) neturi pavarų dėžės, todėl yra patikimesnės ir reikalauja mažiau priežiūros, ypač jūrinėse elektrinėse.
+Reguliuojamų aktyvų bazė (angl. Regulated Asset Base, RAB) yra bendra operatoriaus turto, naudojamo reguliuojamai veiklai, vertė, nuo kurios skaičiuojama leidžiama investicijų grąža ir nustatomi tarifai.
+Plačiosios zonos stebėjimo sistemos (angl. Wide Area Monitoring Systems, WAMS) naudoja sinchronizuotus matavimus iš daugelio tinklo taškų, kad operatoriai galėtų matyti bendrą sistemos būklę realiu laiku.
+Išmanusis pastato parengtumo rodiklis (angl. Smart Readiness Indicator, SRI) vertina pastato gebėjimą prisitaikyti prie vartotojo poreikių ir tinklo reikalavimų, naudojant išmaniąsias technologijas.
+Suslėgto oro energijos kaupimas (angl. Compressed Air Energy Storage, CAES) yra technologija, kai perteklinė energija naudojama orui suspausti ir laikyti požeminėse ertmėse, o prireikus oras išleidžiamas sukti turbiną.
+Uždarosios skirstymo sistemos yra privatūs elektros tinklai, pavyzdžiui, dideliuose pramonės parkuose ar prekybos centruose, kurie turi vieną prisijungimo tašką prie viešojo tinklo.
+Elektros energijos tiekimo grandinė apima visus etapus nuo pirminio energijos šaltinio (pvz., dujų, saulės) iki galutinio elektros panaudojimo vartotojo įrenginyje.
+Rudenį elektros suvartojimas didėja dėl trumpėjančių dienų ir anksčiau įjungiamo apšvietimo bei dažnesnio buvimo namuose, net jei pagrindinis šildymas dar nenaudojamas.
+Pavasarį suvartojimas dažniausiai mažėja dėl ilgėjančių dienų, tačiau permainingi orai gali lemti trumpalaikius šildymo poreikio šuolius.
+Karštą vasaros dieną elektros tinklo apkrova smarkiai išauga dėl masiškai naudojamų kondicionierių ir vėdinimo sistemų, kurių galia prilygsta elektriniams šildytuvams.
+Net jums išvykus, elektros energiją nuolat naudoja budėjimo režime palikti prietaisai, šaldytuvas, maršrutizatorius ir įjungtas vandens šildytuvas.
+Savaitgalio rytais suvartojimas padidėja, nes namuose gaminamas maistas, naudojama buitinė technika ir pramogų įrenginiai, kai darbo dienomis tuo metu namai būna tušti.
+Taip, geriau apšiltintame name rečiau prireikia naudoti papildomus elektrinius šildytuvus vėsiais vakarais, taip sumažinant bendrą elektros suvartojimą.
+Naujo šaldytuvo energijos taupymo efektas išryškėja per ilgesnį laiką, o trumpalaikėje perspektyvoje jį gali užgožti kitų prietaisų naudojimo pokyčiai.
+Naktinis krovimas yra naudingas tiems, kas turi dviejų laiko zonų tarifą, nes net ir mažos galios prietaisų naudojimas pigesniu laiku prisideda prie bendro taupymo.
+Sąskaitas gaunate už iš tinklo atgautą elektrą tamsiuoju paros metu, pasinaudojimo tinklais mokestį ir galios dedamąją, kurių saulės elektrinė nepadengia.
+Jei vietinė transformatorinė yra sena ir apkrauta, vienu metu kraunantis keliems elektromobiliams gali nežymiai kristi įtampa visame kvartale.
+ESO („Energijos skirstymo operatorius“) yra bendrovė, atsakinga už elektros ir gamtinių dujų skirstymą, tinklų priežiūrą bei gedimų šalinimą Lietuvoje.
+Net ir nepakitus suvartojimui, galutinė suma gali augti dėl didesnės elektros biržos kainos, pasikeitusio persiuntimo tarifo, pasibaigusio fiksuotos kainos laikotarpio ar didesnio vartojimo brangiomis piko valandomis.
+Biržos planas labiausiai tinka tiems vartotojams, kurie gali perkelti didesnę dalį vartojimo į nakties ar savaitgalio valandas; jei vartojimas vyksta daugiausia piko metu, fiksuota kaina suteikia daugiau stabilumo.
+Saulės elektrinė nepadengia tinklų naudojimo, galios dedamosios ir kitų reguliuojamų mokesčių, taip pat elektros, atgautos iš tinklo tais laikotarpiais, kai vietinė gamyba nevyksta.
+Perteklinė saulės elektrinės pagaminta energija patenka į bendrą tinklą ir yra virtualiai kaupiama, kad vėliau būtų atgauta pagal pasirinktą atsiskaitymo modelį.
+Kovo 31 d. yra reglamentuota kaupimo laikotarpio pabaiga, skirta subalansuoti sistemą ir paskatinti gaminančius vartotojus parinkti elektrinės galią pagal realų vartojimą.
+Saulės elektrinės galią galima didinti, tačiau prieš tai būtina įvertinti objekto leistinąją galią ir gauti ESO technines sąlygas, nes gali prireikti tinklo pertvarkymo.
+Leistinoji galia riboja, kiek galingų prietaisų galima naudoti vienu metu; ją viršijus, suveikia apsauga, net jei mėnesinis suvartojimas nėra didelis.
+Elektromobilis padidina elektros suvartojimą, tačiau kraunant jį naktimis ar pigiausiomis biržos valandomis, eksploatacijos kaina dažnai išlieka mažesnė nei degalų.
+Elektros kaina biržoje keičiasi kas valandą, nes tiesiogiai reaguoja į pasiūlos ir paklausos balansą, oro sąlygas, gamybos apimtis ir tarpsisteminių jungčių apkrovimą.
+Neigiama elektros kaina taikoma tik energijos dedamajai biržoje – tinklų mokesčiai, PVM ir kiti reguliuojami mokesčiai vis tiek išlieka.
+Už elektros tiekimo patikimumą, gedimų šalinimą ir tinklų būklę visada atsakingas ESO, nepriklausomai nuo pasirinkto elektros tiekėjo.
+Elektros tiekėjo keitimas paprastai galimas tik padengus visus įsiskolinimus esamam tiekėjui.
+Dviejų laiko zonų tarifas yra naudingas tik tada, kai reikšminga dalis elektros suvartojama naktimis ar savaitgaliais; kitu atveju vienos zonos tarifas gali būti ekonomiškesnis.
+Svarbu stebėti ne tik bendrą suvartotų kilovatvalandžių kiekį, bet ir vartojimo laiką, nes būtent jis lemia kainą, galimybę taupyti ir efektyviai išnaudoti saulės elektrinę.
+Šaltuoju metų laikotarpiu elektros suvartojimas dažniausiai išauga dėl ilgesnio apšvietimo naudojimo, dažnesnio šildymo įrenginių, boilerių ir džiovyklių veikimo.
+Žiemą elektros kaina dažnai būna aukštesnė, nes padidėja bendras energijos poreikis, sumažėja saulės gamyba ir labiau apkraunamas elektros tinklas.
+Pavasarį ir rudenį vartojimas paprastai tampa tolygesnis, nes mažėja šildymo poreikis, o dienos ilgėja, todėl sąskaitos dažnai būna mažesnės.
+Vasarą elektros suvartojimą gali padidinti oro kondicionieriai, vandens šildymas ir aktyvesnis buitinių prietaisų naudojimas dienos metu.
+Vasaros laikotarpiu saulės elektrinės pagamina daugiausiai energijos, todėl gaminantys vartotojai dažnai sukaupia didžiausią elektros perteklių.
+Rudenį sukaupta saulės energija pradedama aktyviau naudoti, kai gamyba mažėja, o vartojimas palaipsniui didėja.
+Metų sezonai lemia ne tik bendrą elektros suvartojimo kiekį, bet ir vartojimo laiką, kuris tiesiogiai veikia galutinę elektros kainą.
+Dideli elektros vartojimo šuoliai dažniausiai atsiranda tuo metu, kai vienu metu įsijungia keli didelės galios prietaisai, pavyzdžiui, elektrinis šildymas, vandens šildytuvas, viryklė ar elektromobilio įkrovimas.
+Rytais elektros suvartojimas išauga dėl kasdienių rutinų – ruošiami pusryčiai, naudojami kavos aparatai, vandens šildytuvai, apšvietimas ir buitinė technika.
+Dienos metu vartojimas priklauso nuo to, ar žmonės dirba iš namų, ar namuose veikia kompiuteriai, kondicionieriai, gamybinė ar kita elektros įranga.
+Vakare fiksuojamas didžiausias elektros vartojimas, nes tuo pačiu metu grįžtama namo, gaminamas maistas, naudojamas apšvietimas, pramogų įranga ir kraunami įrenginiai.
+Žiemos laikotarpiu elektros suvartojimas padidėja dėl trumpesnių dienų, dažnesnio apšvietimo, didesnio šildymo, boilerių ir kitų šilumą generuojančių prietaisų naudojimo.
+Elektros kaina gali būti didelė dėl išaugusios paklausos piko valandomis, ribotos pigios gamybos, brangesnių elektrinių įjungimo ir elektros importo poreikio.
+Kainai taip pat daro įtaką oro sąlygos, kuro kainos, tinklų apkrovimas, tarpsisteminės jungtys ir bendras regiono energijos balansas.
